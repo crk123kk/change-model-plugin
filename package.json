@@ -106,7 +106,7 @@
     "vscode:prepublish": "node esbuild.js --production",
     "build": "node esbuild.js",
     "watch": "node esbuild.js --watch",
-    "package": "vsce package",
+    "package": "vsce package --no-dependencies -o release/",
     "lint": "eslint src --ext ts"
   },
   "devDependencies": {

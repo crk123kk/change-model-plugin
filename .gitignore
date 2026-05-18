@@ -8,8 +8,10 @@ node_modules/
 dist/
 out/
 
-# Packaged extension
+# Packaged extension — only `release/*.vsix` is tracked for repo / GitHub download
 *.vsix
+!release/
+!release/*.vsix
 
 # VS Code extension test runner
 .vscode-test/
