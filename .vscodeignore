@@ -1,0 +1,16 @@
+# Dev / source (extension runs from dist/)
+src/**
+esbuild.js
+tsconfig.json
+
+# Dependencies & tooling
+node_modules/**
+.vscode/**
+.vscode-test/**
+
+# IDE / local
+.cursor/**
+.git/**
+
+# Artifacts
+*.vsix
